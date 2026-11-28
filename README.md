@@ -1,5 +1,5 @@
 # 📸 석적필름 (Seokjeok Film)
-
+<br/>
 
 <p align="center">
   <img src="https://img.shields.io/badge/PROJECT-2026-111111?style=for-the-badge" />
@@ -11,7 +11,7 @@
   석적중학교의 특별한 순간을 기록하다.
 </p>
 
-⸻
+---
 
 🎞️ About
 
@@ -45,7 +45,7 @@ Backend
 > 개발 종료	2026. 12. 27. <br/>
 > 부스 운영	2026. 12. 30. <br/>
 
-27 DAYS 개발 기간
+27d 개발 기간
 
 🎪 Event
 
@@ -68,7 +68,7 @@ Developed by Team Bugmaker
 
 2026 Seokjeok Middle School Club Project
 
-⸻
+---
 
 <p align="center">
   <strong>SEOKJEOK FILM</strong><br/>
