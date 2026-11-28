@@ -38,7 +38,7 @@ Backend
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
 </p>
 
-### ’📅‘ Development
+### `📅` Development
 
 > 개발 시작	2026. 12. 01. <br/>
 > 개발 종료	2026. 12. 27. (예상) <br/> 
