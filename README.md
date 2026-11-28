@@ -13,7 +13,7 @@
 
 ---
 
-🎞️ About
+`🎞️` About
 
 석적필름은 2026년 석적중학교 동아리 부스 체험을 위해 제작된 인생네컷 형태의 포토부스 프로그램입니다.
 
@@ -21,7 +21,7 @@
 
 HTML, CSS, JavaScript를 활용한 프론트엔드 개발부터 Python, Flask를 활용한 백엔드 개발까지 직접 진행한 프로젝트입니다.
 
-🛠️ Tech Stack
+`🛠️` Tech Stack
 
 Frontend
 
@@ -38,23 +38,22 @@ Backend
   <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
 </p>
 
-📅 Development
+’📅‘ Development
 
-구분	일정
 > 개발 시작	2026. 12. 01. <br/>
 > 개발 종료	2026. 12. 27. <br/>
 > 부스 운영	2026. 12. 30. <br/>
 
-27d 개발 기간
+=> 총 **27d**의 개발기간
 
-🎪 Event
+`🎪` Event
 
 * 행사명: 2026 석적중학교 동아리 부스
 * 프로젝트명: 석적필름
 * 운영일: 2026. 12. 30.
 * 운영 형태: 셀프 포토부스
 
-👨‍💻 Development
+`👨‍💻` Development
 
 본 프로젝트는 프론트엔드와 백엔드 기술을 함께 활용하여 제작되었습니다.
 
@@ -62,7 +61,7 @@ Backend
 * Python / Flask를 활용한 서버 개발
 * 학교 행사 환경에 맞춘 포토부스 프로그램 제작
 
-🏷️ Credits
+`🏷️` Credits
 
 Developed by Team Bugmaker
 
