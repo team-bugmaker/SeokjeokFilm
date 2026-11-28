@@ -1,4 +1,4 @@
-📸 석적필름 (Seokjeok Film)
+# 📸 석적필름 (Seokjeok Film)
 
 <p align="center">
   <img src="https://img.shields.io/badge/PROJECT-2026-111111?style=for-the-badge" />
@@ -40,9 +40,9 @@ Backend
 📅 Development
 
 구분	일정
-개발 시작	2026. 12. 01.
-개발 종료	2026. 12. 27.
-부스 운영	2026. 12. 30.
+> 개발 시작	2026. 12. 01.
+> 개발 종료	2026. 12. 27.
+> 부스 운영	2026. 12. 30.
 
 27 DAYS 개발 기간
 
