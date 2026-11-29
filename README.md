@@ -63,7 +63,7 @@ Backend
 
 ### `🏷️` Credits
 
-Developed by Team Bugmaker
+Developed by Team_Bugmaker
 
 2026 Seokjeok Middle School Club Project
 
