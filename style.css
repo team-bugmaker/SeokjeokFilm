@@ -1,0 +1,65 @@
+/* 온글잎 박다연체 - 폰트 파일의 수정·복제·배포 및 유료 판매 외 다른 용도로 사용 가능 */
+@font-face {
+    font-family: 'OngleipParkDahyeon';
+    src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2411-3@1.0/Ownglyph_ParkDaHyun.woff2') format('woff2');
+    font-weight: normal;
+    font-display: swap;
+}
+
+/* 배경 */
+body {
+    margin: 0;
+    background-color: #F3E8D3;
+    font-family: 'OngleipParkDahyeon', sans-serif;
+}
+
+#bgTexture {
+    position: absolute;
+    z-index: -1;
+}
+
+/* 상단 */
+
+.ex-images {
+    height: 541.82px;
+    padding-top: 109px;
+}
+
+/* 하단 */
+#title {
+    font-size: 96px;
+    color: #332A23;
+    text-align: center;
+    
+    margin-top: 72px;
+    margin-bottom: 0px;
+}
+
+#subtitle {
+    font-size: 50px;
+    color: #7B6A58;
+    text-align: center;
+
+    margin-top: 0px;
+    margin-left: 45px;
+    margin-bottom: 0px;
+}
+
+#start {
+    background-color: #C96B3C;
+    background-image: url('assets/btnTexture.png');
+    width: 647px;
+    height: 104px;
+    border-radius: 100px;
+
+    display: block;
+    margin: 0 auto;
+    margin-top: 126px;
+
+    text-align: center;
+    font-size: 50px;
+    font-family: 'OngleipParkDahyeon', sans-serif;
+    color: #FFFFFF;
+
+    border: none;
+}
