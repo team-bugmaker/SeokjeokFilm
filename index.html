@@ -5,11 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Life4Cut</title>
     <link rel="stylesheet" href="style.css">
+    <script src="index.js" defer></script>
 </head>
 <body>
-    <img src="assets/bgTexture.png" id="bgTexture">
-    
     <div class="MainPage">
+        <img src="assets/bgTexture.png" id="bgTexture">
         <div class="ex-images">
             <img src="assets/line.png" id="line">
         </div>
@@ -17,7 +17,7 @@
         <p id="title">석적네컷</p>
         <p id="subtitle">in 석적중학교</p>
 
-        <button id="start">시작하기</button>
+        <button id="start" onclick="showWarningPage()">시작하기</button>
     </div>
 </body>
 </html>

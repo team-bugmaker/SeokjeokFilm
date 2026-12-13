@@ -18,7 +18,16 @@ body {
     z-index: -1;
 }
 
+
+
+/* Landing Page */
+
 /* 상단 */
+
+.MainPage {
+    padding: 0px;
+    margin: 0px;
+}
 
 .ex-images {
     height: 541.82px;
@@ -63,3 +72,4 @@ body {
 
     border: none;
 }
+
