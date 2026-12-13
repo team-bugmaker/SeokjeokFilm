@@ -1,0 +1,6 @@
+<div class="WarningPage">
+        <p class="Warning Title">촬영 전 주의사항</p>
+
+        <p class="Warning Content">1. 총 8장을 찍은 뒤, 4장을 골라요.</p>
+        <p class="Warning Content">2. 바닥에 있는 빨간 선 앞으로 오게 될 경우<br/>굉장한 얼빡샷을 경험하실 수 있어요.</p>
+    </div>

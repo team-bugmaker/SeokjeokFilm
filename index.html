@@ -8,8 +8,8 @@
     <script src="index.js" defer></script>
 </head>
 <body>
-    <div class="MainPage">
-        <img src="assets/bgTexture.png" id="bgTexture">
+    <img src="assets/bgTexture.png" id="bgTexture">
+    <div id="MainPage", class="screen active">
         <div class="ex-images">
             <img src="assets/line.png" id="line">
         </div>
@@ -17,7 +17,19 @@
         <p id="title">석적네컷</p>
         <p id="subtitle">in 석적중학교</p>
 
-        <button id="start" onclick="showWarningPage()">시작하기</button>
+        <button class="btn" id="startBtn" onclick="showScreen('WarningPage')">시작하기</button>
+    </div>
+    <div id="WarningPage" class="screen">
+        <p class="WarningTitle">촬영 전 주의사항</p>
+        <div class="WarningContainer">
+            <p class="WarningContent" id="firstWarning">1. 총 8장을 찍은 뒤, <span class="WarningStrong">4장을 골라요.</span></p>
+            <p class="WarningContent">2. 바닥에 있는 <span class="WarningStrong">빨간 선</span> 앞으로 오게 될 경우<br/>굉장한 얼빡샷을 경험하실 수 있어요.</p>
+            <p class="WarningContent">3. 친구와 함께 찍으실 경우 친구가 싫어하는<br/>포즈나 표정을 <span class="WarningStrong">강제로 시키기 않아요.</span></p>
+            <p class="WarningContent"><span class="WarningStrong">4. 소품을 밖으로</span> 들고 나가지 않아요.</p>
+            <p class="WarningContent">5. 촬영 후 나오는 인쇄물 상단에 있는 QR코드는<br/>축제가 끝난 후 <span class="WarningStrong">최대 7일까지</span> 사용이 가능해요.<br/>그 전에 <span class="WarningStrong">저장</span>해두시는거 잊지마세요!</p>
+            <p class="WarningContent" id="lastWarning">6. 촬영 후 나온 <span class="WarningStrong">결과물, 영상은 학교 축제 홍보용과</span><br/>같은 용도로 사용될 수 있어요.</p>
+        </div>
+        <button class="btn" id="warningBtn" onclick="showScreen('TakingPicture')">알겠어요!</button>
     </div>
 </body>
 </html>
