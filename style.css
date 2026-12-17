@@ -128,7 +128,49 @@ body {
     margin-top: 69px;
 }
 
+/* 촬영 파트 */
+.CountPicture {
+    font-size: 40px;
+    color: #7B6A58;
+    text-align: right;
 
+    padding-right: 38px;
+    padding-top: 35px;
+
+    margin: 0px;
+}
+
+
+.CountTime {
+    font-size: 96px;
+    color: #332A23;
+    text-align: center;
+
+    padding-top: 41px;
+    margin: 0px;
+}
+
+.CameraContainer {
+    margin-top: 34px;
+    margin-left: 115px;
+
+    width: 603px;
+    height: 679px;
+    border-radius: 30px;
+
+    overflow: hidden;
+    background: #000000;
+
+    box-sizing: border-box;
+}
+
+.CameraContainer video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    transform: scaleX(-1);
+}
 
 /* JS */
 .screen {

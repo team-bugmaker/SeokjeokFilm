@@ -34,7 +34,19 @@
             <p class="WarningContent">5. 촬영 후 나오는 인쇄물 상단에 있는 QR코드는<br/>축제가 끝난 후 <span class="WarningStrong">최대 7일까지</span> 사용이 가능해요.<br/>그 전에 <span class="WarningStrong">저장</span>해두시는거 잊지마세요!</p>
             <p class="WarningContent" id="lastWarning">6. 촬영 후 나온 <span class="WarningStrong">결과물, 영상은 학교 축제 홍보용과</span><br/>같은 용도로 사용될 수 있어요.</p>
         </div>
-        <button class="btn" id="warningBtn" onclick="showScreen('TakingPicture')">알겠어요!</button>
+        <button class="btn" id="warningBtn" onclick="showScreen('TakingPictures')">알겠어요!</button>
+    </div>
+
+    <!-- 촬영 파트 -->
+    <div id="TakingPictures" class="screen">
+        <p class="CountPicture">1/4</p>
+        <p class="CountTime">포즈를 취하세요!</p>
+        <div class="CameraContainer">
+            <video id="video" autoplay playsinline></video>
+            <canvas id="canvas"></canvas>
+        </div>
+
+        <button class="btn" id="warningBtn" onclick="showScreen('TakingPictures')">촬영하기</button>
     </div>
 </body>
 </html>
