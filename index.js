@@ -7,7 +7,7 @@ function showScreen(screenId) {
     document.getElementById(screenId).classList.add('active');
 }
 
-const video = document.getElementById("camera");
+const video = document.getElementById("video");
 
 async function startCamera() {
     try {
